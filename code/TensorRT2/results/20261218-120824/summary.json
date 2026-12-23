@@ -1,0 +1,153 @@
+{
+  "configurations": [
+    {
+      "mode": "baseline",
+      "runs": 4,
+      "queries": 48147,
+      "mean_ms": 0.7691590965584564,
+      "p50_ms": 0.755859,
+      "p95_ms": 0.900879,
+      "p99_ms": 1.0573394000000005,
+      "qps": 1203.4764263896457,
+      "qps_min": 1189.32,
+      "qps_max": 1223.8,
+      "gpu_ms": 0.7138959628014208,
+      "enqueue_ms": 0.5284389277836625,
+      "consistency_cpu": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.02929089965820353,
+        "mae_logit": 0.004463948386110728,
+        "max_abs_probability": 0.00321400645005393
+      },
+      "consistency_baseline": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.0,
+        "mae_logit": 0.0,
+        "max_abs_probability": 0.0
+      },
+      "delta_qps_pct": 0.0,
+      "delta_mean_pct": 0.0,
+      "delta_p95_pct": 0.0
+    },
+    {
+      "mode": "fp16",
+      "runs": 4,
+      "queries": 65018,
+      "mean_ms": 0.5554067233227722,
+      "p50_ms": 0.541016,
+      "p95_ms": 0.657715,
+      "p99_ms": 0.9023025200000004,
+      "qps": 1625.2712201657816,
+      "qps_min": 1610.18,
+      "qps_max": 1635.0,
+      "gpu_ms": 0.4993407043587929,
+      "enqueue_ms": 0.5509201282106494,
+      "consistency_cpu": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.143878187561036,
+        "mae_logit": 0.014655032544436031,
+        "max_abs_probability": 0.011183602221188249
+      },
+      "consistency_baseline": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.12100000000000044,
+        "mae_logit": 0.013074780970166669,
+        "max_abs_probability": 0.008424079583344957
+      },
+      "delta_qps_pct": 35.04803123078148,
+      "delta_mean_pct": -27.79039787634351,
+      "delta_p95_pct": -26.991860172120774
+    },
+    {
+      "mode": "graph",
+      "runs": 4,
+      "queries": 60899,
+      "mean_ms": 0.5985936152153566,
+      "p50_ms": 0.587891,
+      "p95_ms": 0.609375,
+      "p99_ms": 0.871094,
+      "qps": 1522.2847144106986,
+      "qps_min": 1509.87,
+      "qps_max": 1545.69,
+      "gpu_ms": 0.5438049859275192,
+      "enqueue_ms": 0.01146384031264881,
+      "consistency_cpu": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.02929089965820353,
+        "mae_logit": 0.004463948386110728,
+        "max_abs_probability": 0.00321400645005393
+      },
+      "consistency_baseline": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.0,
+        "mae_logit": 0.0,
+        "max_abs_probability": 0.0
+      },
+      "delta_qps_pct": 26.49061344537158,
+      "delta_mean_pct": -22.17557877249089,
+      "delta_p95_pct": -32.35773061643128
+    },
+    {
+      "mode": "fp16_graph",
+      "runs": 4,
+      "queries": 100364,
+      "mean_ms": 0.3379635515224583,
+      "p50_ms": 0.336914,
+      "p95_ms": 0.344727,
+      "p99_ms": 0.357422,
+      "qps": 2508.8930163261534,
+      "qps_min": 2496.37,
+      "qps_max": 2529.09,
+      "gpu_ms": 0.28314511599776815,
+      "enqueue_ms": 0.011466561358654499,
+      "consistency_cpu": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.143878187561036,
+        "mae_logit": 0.014655032544436031,
+        "max_abs_probability": 0.011183602221188249
+      },
+      "consistency_baseline": {
+        "images": 6,
+        "top1": 6,
+        "top5_set": 6,
+        "top5_order": 6,
+        "max_abs_logit": 0.12100000000000044,
+        "mae_logit": 0.013074780970166669,
+        "max_abs_probability": 0.008424079583344957
+      },
+      "delta_qps_pct": 108.47047447806486,
+      "delta_mean_pct": -56.060644275722616,
+      "delta_p95_pct": -61.73437276260185
+    }
+  ],
+  "samples": [
+    "astronaut",
+    "chelsea",
+    "coffee",
+    "dog",
+    "motorcycle_left",
+    "rocket"
+  ],
+  "max_abs_logit_graph_only": 0.0
+}

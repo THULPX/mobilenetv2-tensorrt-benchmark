@@ -1,0 +1,8 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, 566.14",
+  "python": "3.12.4",
+  "onnxruntime": "1.20.1",
+  "numpy": "1.26.4",
+  "model_sha256": "c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5",
+  "input_shape": "input:1x3x224x224"
+}

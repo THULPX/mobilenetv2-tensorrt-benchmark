@@ -1,0 +1,13 @@
+﻿sample,engine,top1_match,top5_order_match,top5_set_match,max_abs_logit,mae_logit,max_abs_probability
+astronaut,fp32.plan,True,True,True,0.0,0.0,0.0
+astronaut,fp16.plan,True,True,True,0.0,0.0,0.0
+chelsea,fp32.plan,True,True,True,0.0,0.0,0.0
+chelsea,fp16.plan,True,True,True,0.0,0.0,0.0
+coffee,fp32.plan,True,True,True,0.0,0.0,0.0
+coffee,fp16.plan,True,True,True,0.0,0.0,0.0
+dog,fp32.plan,True,True,True,0.0,0.0,0.0
+dog,fp16.plan,True,True,True,0.0,0.0,0.0
+motorcycle_left,fp32.plan,True,True,True,0.0,0.0,0.0
+motorcycle_left,fp16.plan,True,True,True,0.0,0.0,0.0
+rocket,fp32.plan,True,True,True,0.0,0.0,0.0
+rocket,fp16.plan,True,True,True,0.0,0.0,0.0

@@ -1,0 +1,49 @@
+﻿mode,sample,reference,top1_match,top5_order_match,top5_set_match,max_abs_logit,mae_logit,max_abs_probability,ref_class,actual_class
+baseline,astronaut,cpu,True,True,True,0.015627225646972498,0.0035567261546168715,0.001608876389271513,bobsled,bobsled
+baseline,astronaut,baseline,True,True,True,0.0,0.0,0.0,bobsled,bobsled
+baseline,chelsea,cpu,True,True,True,0.026593350524902526,0.004813448361494866,0.001014553391917472,Egyptian cat,Egyptian cat
+baseline,chelsea,baseline,True,True,True,0.0,0.0,0.0,Egyptian cat,Egyptian cat
+baseline,coffee,cpu,True,True,True,0.01661708919525151,0.0037261817450024597,1.860829952005094e-05,espresso,espresso
+baseline,coffee,baseline,True,True,True,0.0,0.0,0.0,espresso,espresso
+baseline,dog,cpu,True,True,True,0.014338608093261929,0.003298185001729163,0.0001180159069742448,Samoyed,Samoyed
+baseline,dog,baseline,True,True,True,0.0,0.0,0.0,Samoyed,Samoyed
+baseline,motorcycle_left,cpu,True,True,True,0.01874306640625001,0.004193557396615811,0.0011634839324105029,moped,moped
+baseline,motorcycle_left,baseline,True,True,True,0.0,0.0,0.0,moped,moped
+baseline,rocket,cpu,True,True,True,0.02929089965820353,0.007195591657205201,0.00321400645005393,space shuttle,space shuttle
+baseline,rocket,baseline,True,True,True,0.0,0.0,0.0,space shuttle,space shuttle
+fp16,astronaut,cpu,True,True,True,0.06469880256652827,0.011781824654879165,0.0012693434423978467,bobsled,bobsled
+fp16,astronaut,baseline,True,True,True,0.0632299999999999,0.011585721709999991,0.002536225591637742,bobsled,bobsled
+fp16,chelsea,cpu,True,True,True,0.07585716247558594,0.017718302038055238,0.0023885340528420063,Egyptian cat,Egyptian cat
+fp16,chelsea,baseline,True,True,True,0.06222999999999956,0.01521105025500001,0.0013739806609245342,Egyptian cat,Egyptian cat
+fp16,coffee,cpu,True,True,True,0.05628263610839834,0.011488947086580143,0.0002848544434217448,espresso,espresso
+fp16,coffee,baseline,True,True,True,0.05320999999999998,0.010005147489999994,0.00030346274294179576,espresso,espresso
+fp16,dog,cpu,True,True,True,0.06165897506713858,0.014986624738443397,0.004167410245010661,Samoyed,Samoyed
+fp16,dog,baseline,True,True,True,0.05660999999999916,0.013770985751000001,0.004049394338036416,Samoyed,Samoyed
+fp16,motorcycle_left,cpu,True,True,True,0.047861553424072265,0.010619855461777976,0.0038965035707825,moped,moped
+fp16,motorcycle_left,baseline,True,True,True,0.046638200000000005,0.01010292078000001,0.00418627743825617,moped,moped
+fp16,rocket,cpu,True,True,True,0.143878187561036,0.021334641286880267,0.011183602221188249,space shuttle,space shuttle
+fp16,rocket,baseline,True,True,True,0.12100000000000044,0.017772859834999995,0.008424079583344957,space shuttle,space shuttle
+graph,astronaut,cpu,True,True,True,0.015627225646972498,0.0035567261546168715,0.001608876389271513,bobsled,bobsled
+graph,astronaut,baseline,True,True,True,0.0,0.0,0.0,bobsled,bobsled
+graph,chelsea,cpu,True,True,True,0.026593350524902526,0.004813448361494866,0.001014553391917472,Egyptian cat,Egyptian cat
+graph,chelsea,baseline,True,True,True,0.0,0.0,0.0,Egyptian cat,Egyptian cat
+graph,coffee,cpu,True,True,True,0.01661708919525151,0.0037261817450024597,1.860829952005094e-05,espresso,espresso
+graph,coffee,baseline,True,True,True,0.0,0.0,0.0,espresso,espresso
+graph,dog,cpu,True,True,True,0.014338608093261929,0.003298185001729163,0.0001180159069742448,Samoyed,Samoyed
+graph,dog,baseline,True,True,True,0.0,0.0,0.0,Samoyed,Samoyed
+graph,motorcycle_left,cpu,True,True,True,0.01874306640625001,0.004193557396615811,0.0011634839324105029,moped,moped
+graph,motorcycle_left,baseline,True,True,True,0.0,0.0,0.0,moped,moped
+graph,rocket,cpu,True,True,True,0.02929089965820353,0.007195591657205201,0.00321400645005393,space shuttle,space shuttle
+graph,rocket,baseline,True,True,True,0.0,0.0,0.0,space shuttle,space shuttle
+fp16_graph,astronaut,cpu,True,True,True,0.06469880256652827,0.011781824654879165,0.0012693434423978467,bobsled,bobsled
+fp16_graph,astronaut,baseline,True,True,True,0.0632299999999999,0.011585721709999991,0.002536225591637742,bobsled,bobsled
+fp16_graph,chelsea,cpu,True,True,True,0.07585716247558594,0.017718302038055238,0.0023885340528420063,Egyptian cat,Egyptian cat
+fp16_graph,chelsea,baseline,True,True,True,0.06222999999999956,0.01521105025500001,0.0013739806609245342,Egyptian cat,Egyptian cat
+fp16_graph,coffee,cpu,True,True,True,0.05628263610839834,0.011488947086580143,0.0002848544434217448,espresso,espresso
+fp16_graph,coffee,baseline,True,True,True,0.05320999999999998,0.010005147489999994,0.00030346274294179576,espresso,espresso
+fp16_graph,dog,cpu,True,True,True,0.06165897506713858,0.014986624738443397,0.004167410245010661,Samoyed,Samoyed
+fp16_graph,dog,baseline,True,True,True,0.05660999999999916,0.013770985751000001,0.004049394338036416,Samoyed,Samoyed
+fp16_graph,motorcycle_left,cpu,True,True,True,0.047861553424072265,0.010619855461777976,0.0038965035707825,moped,moped
+fp16_graph,motorcycle_left,baseline,True,True,True,0.046638200000000005,0.01010292078000001,0.00418627743825617,moped,moped
+fp16_graph,rocket,cpu,True,True,True,0.143878187561036,0.021334641286880267,0.011183602221188249,space shuttle,space shuttle
+fp16_graph,rocket,baseline,True,True,True,0.12100000000000044,0.017772859834999995,0.008424079583344957,space shuttle,space shuttle

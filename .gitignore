@@ -1,0 +1,40 @@
+# Python and Windows / IDE local state
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+acl-recovery/
+~$*
+.env
+.env.*
+*.pem
+
+# Downloaded assets and local runtimes
+/code/TensorRT/.reference/
+/code/TensorRT/TensorRT-*/
+/code/TensorRT/mobilenetv2-12.onnx
+/code/TensorRT/dog.jpg
+/code/TensorRT/imagenet_classes.txt
+/code/TensorRT2/samples/
+/code/TensorRT/upstream/
+
+# Only the two published result snapshots are versioned
+/code/TensorRT/results/*
+!/code/TensorRT/results/20261217-220106/
+/code/TensorRT/results/20261217-220106/*
+!/code/TensorRT/results/20261217-220106/rounds.csv
+!/code/TensorRT/results/20261217-220106/summary.json
+!/code/TensorRT/results/20261217-220106/environment.json
+/code/TensorRT2/results/*
+!/code/TensorRT2/results/20261218-120824/
+/code/TensorRT2/results/20261218-120824/*
+!/code/TensorRT2/results/20261218-120824/comparison.csv
+!/code/TensorRT2/results/20261218-120824/rounds.csv
+!/code/TensorRT2/results/20261218-120824/summary.json
+!/code/TensorRT2/results/20261218-120824/environment.json
+!/code/TensorRT2/results/20261218-120824/graph_consistency.csv
+!/code/TensorRT2/results/20261218-120824/output_consistency.csv
+
+# Generated artifacts
+*.plan
+*.log

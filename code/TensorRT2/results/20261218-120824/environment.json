@@ -1,0 +1,48 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU, 4096, 566.14, WDDM",
+  "python": "3.12.4",
+  "onnxruntime": "1.20.1",
+  "numpy": "1.26.4",
+  "model_sha256": "c0c3f76d93fa3fd6580652a45618618a220fced18babf65774ed169de0432ad5",
+  "input_shape": "input:1x3x224x224",
+  "warmup_ms": 500,
+  "duration_s": 10,
+  "engine_sha256": {
+    "fp32.plan": "9ae4f637160b3a1f71555235d09f3a57d85e6dde051ebe46e0ea7d35e91b08ed",
+    "fp16.plan": "4df3684de81523cc80623c768ee39ce7e64515e7b298c140c0dc5f2fe9cbea57"
+  },
+  "sample_sha256": {
+    "astronaut": "bef25c8c5f3db12f57d6f0daf72425dfcbae8f00a8b7d4da87d34258d11832b2",
+    "chelsea": "9e2c1d47c331f5019f5e51fe020fde613389f5f79bbb74047c79fee340283477",
+    "coffee": "a22131b4c5816fa3792dc755d6dd03519a40b2ef5d9a7b03d63a552e77e93062",
+    "dog": "ca85e7cfa499143bdcafbfa0e8768eba6ecda9091f9537d19cc63d5d29a5610e",
+    "motorcycle_left": "52fff069bbe3f208bc5b1f3e35086f5fc07dd91857d9057de866b66bb7b216a0",
+    "rocket": "6cc562861952ada28b2e24c87c9f2649883e1f3957710423652cd884cc05e7c9"
+  },
+  "orders": [
+    [
+      "baseline",
+      "fp16",
+      "fp16_graph",
+      "graph"
+    ],
+    [
+      "fp16",
+      "graph",
+      "baseline",
+      "fp16_graph"
+    ],
+    [
+      "graph",
+      "fp16_graph",
+      "fp16",
+      "baseline"
+    ],
+    [
+      "fp16_graph",
+      "baseline",
+      "graph",
+      "fp16"
+    ]
+  ]
+}
